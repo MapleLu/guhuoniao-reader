@@ -1,0 +1,122 @@
+[
+  {
+    "bookSourceUrl": "https://maplelu.github.io/guhuoniao-reader",
+    "bookSourceName": "从姑获鸟开始·续写专源",
+    "bookSourceGroup": "自制追更",
+    "bookSourceType": 0,
+    "bookSourceComment": "《从姑获鸟开始》全书精校 + 续写自动同步主源（GitHub Pages）。发现页可直接添加至书架，下拉即更。",
+    "enabled": true,
+    "enabledExplore": true,
+    "enabledCookieJar": false,
+    "customOrder": 0,
+    "weight": 100,
+    "respondTime": 1000,
+    "lastUpdateTime": 1798258326014,
+    "exploreUrl": "[{\"title\": \"《从姑获鸟开始》全书精校 + 续写连载\", \"url\": \"https://maplelu.github.io/guhuoniao-reader/books.json\", \"style\": {\"layout_flexBasisPercent\": 1}}]",
+    "searchUrl": "https://maplelu.github.io/guhuoniao-reader/books.json?q={{key}}",
+    "ruleExplore": {
+      "bookList": "$.books[*]",
+      "name": "$.name",
+      "author": "$.author",
+      "kind": "$.kind",
+      "wordCount": "$.wordCount",
+      "lastChapter": "$.lastChapter",
+      "intro": "$.intro",
+      "coverUrl": "$.coverUrl",
+      "bookUrl": "$.bookUrl",
+      "tocUrl": "$.tocUrl"
+    },
+    "ruleSearch": {
+      "bookList": "$.books[*]",
+      "name": "$.name",
+      "author": "$.author",
+      "kind": "$.kind",
+      "wordCount": "$.wordCount",
+      "lastChapter": "$.lastChapter",
+      "intro": "$.intro",
+      "coverUrl": "$.coverUrl",
+      "bookUrl": "$.bookUrl",
+      "tocUrl": "$.tocUrl"
+    },
+    "ruleBookInfo": {
+      "name": "$.name",
+      "author": "$.author",
+      "kind": "$.kind",
+      "wordCount": "$.wordCount",
+      "lastChapter": "$.lastChapter",
+      "intro": "$.intro",
+      "coverUrl": "$.coverUrl",
+      "tocUrl": "$.tocUrl"
+    },
+    "ruleToc": {
+      "chapterList": "$.chapters[*]",
+      "chapterName": "$.title",
+      "chapterUrl": "$.url",
+      "isVolume": "$.isVolume",
+      "updateTime": "$.meta"
+    },
+    "ruleContent": {
+      "content": "$.content"
+    }
+  },
+  {
+    "bookSourceUrl": "https://ghfast.top/https://raw.githubusercontent.com/MapleLu/guhuoniao-reader/main",
+    "bookSourceName": "从姑获鸟开始·续写备源(移动网络加速)",
+    "bookSourceGroup": "自制追更",
+    "bookSourceType": 0,
+    "bookSourceComment": "《从姑获鸟开始》全书精校 + 续写秒更镜像备源（当户外移动流量直连 GitHub Pages 较慢时，可在阅读中一键换源至此源）。",
+    "enabled": true,
+    "enabledExplore": true,
+    "enabledCookieJar": false,
+    "customOrder": 1,
+    "weight": 99,
+    "respondTime": 1000,
+    "lastUpdateTime": 1798258326014,
+    "exploreUrl": "[{\"title\": \"《从姑获鸟开始》全书精校 + 续写连载\", \"url\": \"https://ghfast.top/https://raw.githubusercontent.com/MapleLu/guhuoniao-reader/main/books.json\", \"style\": {\"layout_flexBasisPercent\": 1}}]",
+    "searchUrl": "https://ghfast.top/https://raw.githubusercontent.com/MapleLu/guhuoniao-reader/main/books.json?q={{key}}",
+    "ruleExplore": {
+      "bookList": "$.books[*]",
+      "name": "$.name",
+      "author": "$.author",
+      "kind": "$.kind",
+      "wordCount": "$.wordCount",
+      "lastChapter": "$.lastChapter",
+      "intro": "$.intro",
+      "coverUrl": "$.coverUrl",
+      "bookUrl": "$.bookUrl",
+      "tocUrl": "$.tocUrl"
+    },
+    "ruleSearch": {
+      "bookList": "$.books[*]",
+      "name": "$.name",
+      "author": "$.author",
+      "kind": "$.kind",
+      "wordCount": "$.wordCount",
+      "lastChapter": "$.lastChapter",
+      "intro": "$.intro",
+      "coverUrl": "$.coverUrl",
+      "bookUrl": "$.bookUrl",
+      "tocUrl": "$.tocUrl"
+    },
+    "ruleBookInfo": {
+      "name": "$.name",
+      "author": "$.author",
+      "kind": "$.kind",
+      "wordCount": "$.wordCount",
+      "lastChapter": "$.lastChapter",
+      "intro": "$.intro",
+      "coverUrl": "$.coverUrl",
+      "tocUrl": "$.tocUrl"
+    },
+    "ruleToc": {
+      "chapterList": "$.chapters[*]",
+      "chapterName": "$.title",
+      "chapterUrl": "$.url",
+      "isVolume": "$.isVolume",
+      "updateTime": "$.meta"
+    },
+    "ruleContent": {
+      "content": "$.content"
+    }
+  }
+]
