@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26 12:12",
-  "total": 778,
+  "updatedAt": "2026-12-27 00:05",
+  "total": 781,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共68章（含续写10章）"
+      "meta": "共71章（含续写13章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4771,6 +4771,24 @@
       "url": "ch/v17_d069.json",
       "isVolume": false,
       "meta": "续写 · 5486字"
+    },
+    {
+      "title": "第七十章 黑茶潮（中）",
+      "url": "ch/v17_d070.json",
+      "isVolume": false,
+      "meta": "续写 · 5142字"
+    },
+    {
+      "title": "第七十一章 黑茶潮（下）",
+      "url": "ch/v17_d071.json",
+      "isVolume": false,
+      "meta": "续写 · 4795字"
+    },
+    {
+      "title": "第七十二章 破雾与北讯",
+      "url": "ch/v17_d072.json",
+      "isVolume": false,
+      "meta": "续写 · 6027字"
     }
   ]
 }
