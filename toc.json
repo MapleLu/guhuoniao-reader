@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27 00:26",
-  "total": 781,
+  "updatedAt": "2026-12-28 15:55",
+  "total": 782,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共71章（含续写13章）"
+      "meta": "共72章（含续写14章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4789,6 +4789,12 @@
       "url": "ch/v17_d072.json",
       "isVolume": false,
       "meta": "续写 · 6035字"
+    },
+    {
+      "title": "第七十三章 五龙先锋",
+      "url": "ch/v17_d073.json",
+      "isVolume": false,
+      "meta": "续写 · 5817字"
     }
   ]
 }
