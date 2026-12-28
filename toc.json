@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28 16:08",
-  "total": 782,
+  "updatedAt": "2026-12-28 16:31",
+  "total": 785,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共72章（含续写14章）"
+      "meta": "共75章（含续写17章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4795,6 +4795,24 @@
       "url": "ch/v17_d073.json",
       "isVolume": false,
       "meta": "续写 · 5828字"
+    },
+    {
+      "title": "第七十四章 西关死局",
+      "url": "ch/v17_d074.json",
+      "isVolume": false,
+      "meta": "续写 · 4580字"
+    },
+    {
+      "title": "第七十五章 拳乱（上）",
+      "url": "ch/v17_d075.json",
+      "isVolume": false,
+      "meta": "续写 · 4085字"
+    },
+    {
+      "title": "第七十六章 拳乱（下）",
+      "url": "ch/v17_d076.json",
+      "isVolume": false,
+      "meta": "续写 · 5059字"
     }
   ]
 }
