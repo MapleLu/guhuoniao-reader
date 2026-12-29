@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 11:55",
-  "total": 788,
+  "updatedAt": "2026-12-29 14:01",
+  "total": 791,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共78章（含续写20章）"
+      "meta": "共81章（含续写23章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4831,6 +4831,24 @@
       "url": "ch/v17_d079.json",
       "isVolume": false,
       "meta": "续写 · 4144字"
+    },
+    {
+      "title": "第八十章 缚蠹与余烬",
+      "url": "ch/v17_d080.json",
+      "isVolume": false,
+      "meta": "续写 · 4485字"
+    },
+    {
+      "title": "第八十一章 广州善后",
+      "url": "ch/v17_d081.json",
+      "isVolume": false,
+      "meta": "续写 · 3980字"
+    },
+    {
+      "title": "第八十二章 归海前夜",
+      "url": "ch/v17_d082.json",
+      "isVolume": false,
+      "meta": "续写 · 3790字"
     }
   ]
 }
