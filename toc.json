@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 14:01",
-  "total": 791,
+  "updatedAt": "2026-12-29 14:22",
+  "total": 794,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共81章（含续写23章）"
+      "meta": "共84章（含续写26章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4849,6 +4849,24 @@
       "url": "ch/v17_d082.json",
       "isVolume": false,
       "meta": "续写 · 3790字"
+    },
+    {
+      "title": "第八十三章 白骨迎门",
+      "url": "ch/v17_d083.json",
+      "isVolume": false,
+      "meta": "续写 · 3484字"
+    },
+    {
+      "title": "第八十四章 忍土归匣",
+      "url": "ch/v17_d084.json",
+      "isVolume": false,
+      "meta": "续写 · 3772字"
+    },
+    {
+      "title": "第八十五章 点兵水宫",
+      "url": "ch/v17_d085.json",
+      "isVolume": false,
+      "meta": "续写 · 4093字"
     }
   ]
 }
