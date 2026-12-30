@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29 16:58",
-  "total": 797,
+  "updatedAt": "2026-12-30 10:37",
+  "total": 800,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共87章（含续写29章）"
+      "meta": "共90章（含续写32章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4885,6 +4885,24 @@
       "url": "ch/v17_d088.json",
       "isVolume": false,
       "meta": "续写 · 4475字"
+    },
+    {
+      "title": "第八十九章 五旗重聚",
+      "url": "ch/v17_d089.json",
+      "isVolume": false,
+      "meta": "续写 · 5105字"
+    },
+    {
+      "title": "第九十章 钢铁之心",
+      "url": "ch/v17_d090.json",
+      "isVolume": false,
+      "meta": "续写 · 4868字"
+    },
+    {
+      "title": "第九十一章 日冕沉渊",
+      "url": "ch/v17_d091.json",
+      "isVolume": false,
+      "meta": "续写 · 4571字"
     }
   ]
 }
