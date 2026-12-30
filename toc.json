@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30 11:00",
-  "total": 800,
+  "updatedAt": "2026-12-30 11:18",
+  "total": 803,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4362,7 +4362,7 @@
       "title": "第十七卷 二入南洋：天母与婆罗洲（续写连载）",
       "url": "",
       "isVolume": true,
-      "meta": "共90章（含续写32章）"
+      "meta": "共93章（含续写35章）"
     },
     {
       "title": "第一章 哗变？",
@@ -4903,6 +4903,24 @@
       "url": "ch/v17_d091.json",
       "isVolume": false,
       "meta": "续写 · 4571字"
+    },
+    {
+      "title": "第九十二章 伶仃降旗",
+      "url": "ch/v17_d092.json",
+      "isVolume": false,
+      "meta": "续写 · 5111字"
+    },
+    {
+      "title": "第九十三章 南洋共主",
+      "url": "ch/v17_d093.json",
+      "isVolume": false,
+      "meta": "续写 · 4243字"
+    },
+    {
+      "title": "第九十四章 四柱开天",
+      "url": "ch/v17_d094.json",
+      "isVolume": false,
+      "meta": "续写 · 4316字"
     }
   ]
 }
