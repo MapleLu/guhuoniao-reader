@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31 13:07",
-  "total": 805,
+  "updatedAt": "2026-12-31 13:26",
+  "total": 808,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4933,6 +4933,30 @@
       "url": "ch/v17_d096.json",
       "isVolume": false,
       "meta": "续写 · 4667字"
+    },
+    {
+      "title": "第十八卷 现世整备与人·癸丑一（上）：五味八珍",
+      "url": "",
+      "isVolume": true,
+      "meta": "共3章（含续写3章）"
+    },
+    {
+      "title": "第九十七章 早春开张",
+      "url": "ch/v18_d097.json",
+      "isVolume": false,
+      "meta": "续写 · 4951字"
+    },
+    {
+      "title": "第九十八章 黑柱清账与故人讯",
+      "url": "ch/v18_d098.json",
+      "isVolume": false,
+      "meta": "续写 · 4745字"
+    },
+    {
+      "title": "第九十九章 介主之礼",
+      "url": "ch/v18_d099.json",
+      "isVolume": false,
+      "meta": "续写 · 3960字"
     }
   ]
 }
