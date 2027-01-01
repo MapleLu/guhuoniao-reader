@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 09:47",
-  "total": 814,
+  "updatedAt": "2027-01-01 15:22",
+  "total": 817,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4938,7 +4938,7 @@
       "title": "第十八卷 现世整备与人·癸丑一（上）：五味八珍",
       "url": "",
       "isVolume": true,
-      "meta": "共9章（含续写9章）"
+      "meta": "共12章（含续写12章）"
     },
     {
       "title": "第九十七章 早春开张",
@@ -4993,6 +4993,24 @@
       "url": "ch/v18_d105.json",
       "isVolume": false,
       "meta": "续写 · 3850字"
+    },
+    {
+      "title": "第一百零六章 水寨同行",
+      "url": "ch/v18_d106.json",
+      "isVolume": false,
+      "meta": "续写 · 3736字"
+    },
+    {
+      "title": "第一百零七章 血参续命",
+      "url": "ch/v18_d107.json",
+      "isVolume": false,
+      "meta": "续写 · 3784字"
+    },
+    {
+      "title": "第一百零八章 千岁入曲",
+      "url": "ch/v18_d108.json",
+      "isVolume": false,
+      "meta": "续写 · 3802字"
     }
   ]
 }
