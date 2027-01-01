@@ -11,7 +11,7 @@
     "customOrder": 0,
     "weight": 100,
     "respondTime": 1000,
-    "lastUpdateTime": 1798706476057,
+    "lastUpdateTime": 1798768037249,
     "exploreUrl": "[{\"title\": \"《从姑获鸟开始》全书精校 + 续写连载\", \"url\": \"https://maplelu.github.io/guhuoniao-reader/books.json\", \"style\": {\"layout_flexBasisPercent\": 1}}]",
     "searchUrl": "https://maplelu.github.io/guhuoniao-reader/books.json?q={{key}}",
     "ruleExplore": {
@@ -71,7 +71,7 @@
     "customOrder": 1,
     "weight": 99,
     "respondTime": 1000,
-    "lastUpdateTime": 1798706476057,
+    "lastUpdateTime": 1798768037249,
     "exploreUrl": "[{\"title\": \"《从姑获鸟开始》全书精校 + 续写连载\", \"url\": \"https://ghfast.top/https://raw.githubusercontent.com/MapleLu/guhuoniao-reader/main/books.json\", \"style\": {\"layout_flexBasisPercent\": 1}}]",
     "searchUrl": "https://ghfast.top/https://raw.githubusercontent.com/MapleLu/guhuoniao-reader/main/books.json?q={{key}}",
     "ruleExplore": {
