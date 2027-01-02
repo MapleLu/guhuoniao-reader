@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01 15:22",
-  "total": 817,
+  "updatedAt": "2027-01-02 10:37",
+  "total": 820,
   "chapters": [
     {
       "title": "第一卷 九龙城擂与姑获鸟",
@@ -4938,7 +4938,7 @@
       "title": "第十八卷 现世整备与人·癸丑一（上）：五味八珍",
       "url": "",
       "isVolume": true,
-      "meta": "共12章（含续写12章）"
+      "meta": "共15章（含续写15章）"
     },
     {
       "title": "第九十七章 早春开张",
@@ -5011,6 +5011,24 @@
       "url": "ch/v18_d108.json",
       "isVolume": false,
       "meta": "续写 · 3802字"
+    },
+    {
+      "title": "第一百零九章 祭江画舫",
+      "url": "ch/v18_d109.json",
+      "isVolume": false,
+      "meta": "续写 · 3799字"
+    },
+    {
+      "title": "第一百一十章 沧海鳌裙",
+      "url": "ch/v18_d110.json",
+      "isVolume": false,
+      "meta": "续写 · 3692字"
+    },
+    {
+      "title": "第一百一十一章 骗经·偷天换日",
+      "url": "ch/v18_d111.json",
+      "isVolume": false,
+      "meta": "续写 · 3495字"
     }
   ]
 }
